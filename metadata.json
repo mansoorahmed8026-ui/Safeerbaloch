@@ -1,0 +1,6 @@
+{
+  "name": "Dr SAFEER MENGAL - Speech Therapy Clinic",
+  "description": "Professional Speech & Language Therapy Clinic in Mansehra, KPK, Pakistan. Expert pediatric and adult speech, language, articulation and fluency care by Dr Safeer Mengal (BS SLP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
